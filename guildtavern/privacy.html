@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 / Privacy Policy</title>
+<style>
+  :root { --bg:#fffaf0; --fg:#2b2118; --muted:#6b5b4b; --accent:#b4571b; --line:#e6d9c4; --card:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1d1812; --fg:#f3e9d8; --muted:#b9a88f; --accent:#f0a05e; --line:#3d3326; --card:#26201a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 -apple-system, "Segoe UI", "Noto Sans KR", "Malgun Gothic", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:20px 16px 48px; }
+  h1 { font-size:1.5rem; margin:.4em 0 .2em; }
+  h2 { font-size:1.15rem; margin:1.6em 0 .4em; color:var(--accent); }
+  p, li { margin:.4em 0; }
+  ul { padding-left:1.2em; }
+  nav { display:flex; gap:8px; margin:12px 0 4px; }
+  nav a { display:inline-block; padding:8px 16px; border:1px solid var(--line); border-radius:999px;
+          color:var(--fg); text-decoration:none; background:var(--card); }
+  .meta { color:var(--muted); font-size:.9rem; }
+  section.lang { margin-top:8px; }
+  /* Show the section picked by the URL fragment; default is Korean. */
+  #en { display:none; }
+  #en:target { display:block; }
+  body:has(#en:target) #ko { display:none; }
+  table { width:100%; border-collapse:collapse; margin:.6em 0; font-size:.95rem; }
+  th, td { border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; }
+  th { background:var(--card); }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Language">
+  <a href="#ko">한국어</a>
+  <a href="#en">English</a>
+</nav>
+
+<section id="ko" class="lang" lang="ko">
+  <h1>개인정보처리방침</h1>
+  <p class="meta">앱: 길드 식당 키우기 : 은퇴 용사의 모험가 식당 (게임 안 이름: 은퇴 용사의 길드 식당, Android, com.euthydos.guildtavern) · 개발자: 에우티도스 게임즈 · 시행일: 2026-11-27</p>
+
+  <p>이 방침은 앱이 어떤 정보를 수집하고 어떻게 사용하는지 설명합니다. 앱은 별도의 계정 가입을 요구하지 않으며(클라우드 저장에는 기기의 Google Play 게임즈 계정을 사용합니다), 이름·이메일·전화번호·위치를 직접 수집하지 않습니다.</p>
+
+  <h2>1. 수집하는 정보</h2>
+  <table>
+    <tr><th>구분</th><th>내용</th><th>제공자</th></tr>
+    <tr><td>광고 식별자</td><td>광고 ID(Android Advertising ID), 기기·앱 정보, 대략적인 지역(IP 기반), 광고 상호작용 기록</td><td>Google Mobile Ads(AdMob)</td></tr>
+    <tr><td>사용 분석</td><td>앱 인스턴스 ID, 게임 진행 이벤트(예: 도달 일차, 환생, 광고 시청 여부, 구매 여부), 기기 모델·OS 버전·앱 버전, 언어</td><td>Firebase Analytics</td></tr>
+    <tr><td>오류 진단</td><td>앱 비정상 종료 및 오류 기록, 기기 상태 정보</td><td>Firebase Crashlytics</td></tr>
+    <tr><td>설정값</td><td>게임 밸런스 조정 값을 내려받기 위한 앱 인스턴스 정보</td><td>Firebase Remote Config</td></tr>
+    <tr><td>클라우드 저장</td><td>게임 진행 상황 사본과 저장 시각·진행 요약(일차, 골드 등), Google Play 게임즈 플레이어 ID</td><td>Google Play 게임즈 서비스(저장된 게임)</td></tr>
+    <tr><td>구매 기록</td><td>구매한 상품, 거래 식별자, 구매 영수증 정보. 결제 수단(카드 번호 등)은 앱이 받지 않으며 Google Play가 처리합니다.</td><td>Google Play 결제</td></tr>
+    <tr><td>서버 시간 확인</td><td>앱을 시작할 때와 앱으로 돌아올 때 Google 서버(www.google.com)에 보내는 HTTPS 요청(HEAD) 1회. 응답이 없으면 Cloudflare(www.cloudflare.com), 그다음 Apple(www.apple.com) 서버에 같은 요청을 보냅니다. 앱은 응답의 날짜 헤더만 읽고 그 밖의 정보를 싣지 않습니다. 모든 인터넷 연결처럼 기기의 IP 주소와 기본 요청 헤더가 상대 서버에 전달됩니다.</td><td>Google, Cloudflare, Apple</td></tr>
+  </table>
+  <p>게임 저장 데이터(진행 상황, 설정)는 기기에 저장됩니다. Google Play 게임즈에 로그인되어 있으면 기기 변경·재설치 후 복원을 위해 진행 상황 사본이 Google Play 게임즈의 저장된 게임에 보관됩니다. 개발자는 별도 서버를 운영하지 않습니다.</p>
+
+  <h2>2. 이용 목적</h2>
+  <ul>
+    <li>보상형 광고 제공 및 광고 성과 측정</li>
+    <li>게임 이용 통계 분석과 서비스 개선, 밸런스 조정</li>
+    <li>오류 원인 파악과 안정성 개선</li>
+    <li>구매 처리, 구매 복원, 부정 거래 방지</li>
+  </ul>
+
+  <h2>3. 제3자 제공 및 처리 위탁</h2>
+  <p>위 정보는 Google LLC 및 그 계열사가 제공하는 서비스(Google Mobile Ads, Firebase, Google Play, Google Play 게임즈 서비스)를 통해 처리됩니다. 서버 시간 확인 요청은 Google 서버로 가고, 응답이 없을 때만 Cloudflare 또는 Apple 서버로 갑니다(날짜 확인용이며 앱 정보를 싣지 않습니다). 각 서비스의 데이터 처리는 Google의 개인정보처리방침(<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>)을 따릅니다. 그 밖의 제3자에게 정보를 판매하거나 제공하지 않습니다.</p>
+
+  <h2>4. 동의와 광고 개인정보 옵션</h2>
+  <p>유럽경제지역(EEA)·영국 등 동의가 필요한 지역에서는 처음 실행할 때 Google UMP(사용자 메시지 플랫폼) 동의 화면이 표시되며, 동의하지 않으면 광고가 요청되지 않습니다. 동의는 언제든지 앱의 <b>설정 → [개인정보 옵션]</b>에서 변경하거나 철회할 수 있습니다. 광고 개인 맞춤 설정은 기기의 <b>설정 → Google → 광고</b>에서도 재설정하거나 끌 수 있습니다.</p>
+
+  <h2>5. 보관 및 파기</h2>
+  <p>분석·오류·광고 데이터는 각 서비스 제공자의 보관 정책에 따라 일정 기간 보관된 뒤 삭제됩니다(Firebase 분석 데이터의 기본 보관 기간은 최대 14개월). 앱을 삭제하거나 앱의 설정 → [데이터 삭제]를 누르면 기기 안의 저장 데이터가 삭제됩니다. 클라우드 저장 사본은 Google Play 게임즈 앱(프로필 → 설정 → Play 게임즈 계정 및 데이터 삭제)에서 삭제할 수 있으며, 아래 연락처로 요청하셔도 됩니다.</p>
+
+  <h2>6. 아동</h2>
+  <p>이 앱은 만 13세 미만(또는 거주 지역의 법적 동의 연령 미만) 아동을 대상으로 하지 않으며, 그러한 아동의 정보를 알면서 수집하지 않습니다. 해당 연령 미만 아동의 정보가 수집되었음을 알게 되면 삭제를 요청하실 수 있습니다.</p>
+
+  <h2>7. 이용자의 권리</h2>
+  <ul>
+    <li>열람·정정·삭제·처리 정지를 요청할 수 있습니다(아래 연락처).</li>
+    <li>앱의 [개인정보 옵션]에서 광고 동의를 변경·철회할 수 있습니다.</li>
+    <li>기기의 광고 ID를 재설정하거나 개인 맞춤 광고를 끌 수 있습니다.</li>
+    <li>앱의 설정 → [데이터 삭제]로 기기 안의 저장 데이터를 지울 수 있고, 클라우드 저장 사본은 Google Play 게임즈 앱에서 지울 수 있습니다.</li>
+    <li>앱을 삭제하면 이후 새로운 정보가 수집되지 않습니다.</li>
+  </ul>
+
+  <h2>8. 방침 변경</h2>
+  <p>방침이 바뀌면 이 페이지를 갱신하고 시행일을 고칩니다.</p>
+
+  <h2>9. 문의</h2>
+  <p>개인정보 관련 문의: <a href="mailto:secter357@gmail.com">secter357@gmail.com</a></p>
+</section>
+
+<section id="en" class="lang" lang="en">
+  <h1>Privacy Policy</h1>
+  <p class="meta">App: Idle Guild Tavern Tycoon (in-game title: Retired Hero's Guild Tavern; Android, com.euthydos.guildtavern) · Developer: Euthydos Games · Effective date: 2026-11-27</p>
+
+  <p>This policy explains what information the app collects and how it is used. The app does not require you to create an account (cloud save uses the Google Play Games account on your device), and it does not directly collect your name, email address, phone number or precise location.</p>
+
+  <h2>1. Information collected</h2>
+  <table>
+    <tr><th>Category</th><th>Data</th><th>Provider</th></tr>
+    <tr><td>Advertising identifiers</td><td>Android Advertising ID, device and app information, approximate region (from IP address), ad interaction records</td><td>Google Mobile Ads (AdMob)</td></tr>
+    <tr><td>Usage analytics</td><td>App instance ID, gameplay events (for example day reached, rebirth, whether an ad was watched, whether a purchase was made), device model, OS and app version, language</td><td>Firebase Analytics</td></tr>
+    <tr><td>Crash diagnostics</td><td>Crash and error reports, device state at the time of the error</td><td>Firebase Crashlytics</td></tr>
+    <tr><td>Configuration</td><td>App instance information used to download game balance settings</td><td>Firebase Remote Config</td></tr>
+    <tr><td>Cloud save</td><td>A copy of your game progress with its save time and a progress summary (day, gold and similar), your Google Play Games player ID</td><td>Google Play Games Services (Saved Games)</td></tr>
+    <tr><td>Purchase records</td><td>Purchased products, transaction identifiers and receipt data. Payment details such as card numbers are never received by the app; Google Play processes them.</td><td>Google Play Billing</td></tr>
+    <tr><td>Server time check</td><td>One HTTPS request (HEAD) to a Google server (www.google.com) when the app starts and when you return to it. If it gets no answer, the same request goes to Cloudflare (www.cloudflare.com) and then Apple (www.apple.com). The app reads only the date header of the response and sends nothing else. As with any internet connection, your device's IP address and basic request headers reach the server.</td><td>Google, Cloudflare, Apple</td></tr>
+  </table>
+  <p>Your saved game (progress and settings) is stored on your device. If you are signed in to Google Play Games, a copy of your progress is kept in Google Play Games Saved Games so you can restore it after changing devices or reinstalling. We do not run any server of our own.</p>
+
+  <h2>2. How we use it</h2>
+  <ul>
+    <li>Showing rewarded ads and measuring ad performance</li>
+    <li>Analyzing usage to improve the game and tune its balance</li>
+    <li>Finding the cause of crashes and improving stability</li>
+    <li>Processing and restoring purchases and preventing fraud</li>
+  </ul>
+
+  <h2>3. Third parties</h2>
+  <p>The information above is processed through services provided by Google LLC and its affiliates (Google Mobile Ads, Firebase, Google Play, Google Play Games Services). The server time check goes to a Google server, and only if that fails to Cloudflare or Apple (it reads the date only and carries no app data). Their handling of data is governed by Google's Privacy Policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). We do not sell your information or share it with other third parties.</p>
+
+  <h2>4. Consent and ad privacy options</h2>
+  <p>In the European Economic Area, the United Kingdom and other regions that require consent, a Google User Messaging Platform (UMP) consent form is shown on first launch; if you do not consent, ads are not requested. You can change or withdraw your consent at any time in the app under <b>Settings → [Privacy Options]</b>. You can also reset or turn off ad personalization in your device's <b>Settings → Google → Ads</b>.</p>
+
+  <h2>5. Retention</h2>
+  <p>Analytics, crash and advertising data are kept for the period set by each service provider and then deleted (Firebase Analytics keeps event data for up to 14 months by default). Uninstalling the app, or tapping Settings → [Delete Data] in the app, deletes the data saved on your device. The cloud copy can be deleted in the Google Play Games app (Profile → Settings → Delete Play Games account &amp; data), or you can ask us using the contact below.</p>
+
+  <h2>6. Children</h2>
+  <p>The app is not directed to children under 13 (or under the age of digital consent in your region), and we do not knowingly collect information from them. If you believe such information has been collected, contact us and we will help you have it removed.</p>
+
+  <h2>7. Your rights</h2>
+  <ul>
+    <li>You may request access, correction, deletion or restriction of processing (see contact below).</li>
+    <li>You can change or withdraw ad consent in the app's [Privacy Options].</li>
+    <li>You can reset your device advertising ID or turn off personalized ads.</li>
+    <li>You can delete the data on your device with Settings → [Delete Data] in the app, and the cloud copy in the Google Play Games app.</li>
+    <li>Uninstalling the app stops further data collection.</li>
+  </ul>
+
+  <h2>8. Changes</h2>
+  <p>If this policy changes, we will update this page and its effective date.</p>
+
+  <h2>9. Contact</h2>
+  <p>Privacy questions: <a href="mailto:secter357@gmail.com">secter357@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
