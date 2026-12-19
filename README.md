@@ -7,6 +7,7 @@ Euthydos Games 앱들의 개인정보처리방침(GitHub Pages)과 AdMob `app-ad
 | https://wealthmassion.github.io/ (`index.html`) | 빚더미 마왕의 지옥 식당 (com.euthydosgames.devilcooking) |
 | https://wealthmassion.github.io/mulimjeon/privacy.html | 무림전 |
 | https://wealthmassion.github.io/guildtavern/privacy.html | 길드 식당 키우기 (com.euthydos.guildtavern) |
+| https://wealthmassion.github.io/lastbell/privacy.html | 라스트 벨: 학원 제패 키우기 (com.lastbell.idle) |
 | https://wealthmassion.github.io/app-ads.txt | AdMob 판매자 확인 (루트에 있어야 함) |
 
 ## 새 게임 추가
