@@ -5,7 +5,10 @@ Euthydos Games 앱들의 개인정보처리방침(GitHub Pages)과 AdMob `app-ad
 | 주소 | 앱 |
 |---|---|
 | https://wealthmassion.github.io/ (`index.html`) | 빚더미 마왕의 지옥 식당 (com.euthydosgames.devilcooking) |
+| https://wealthmassion.github.io/demondiner/privacy-ios.html | 빚더미 마왕의 지옥 식당 (iPhone·iPad) |
+| https://wealthmassion.github.io/demondiner/support.html | 빚더미 마왕의 지옥 식당 문의 (App Store) |
 | https://wealthmassion.github.io/mulimjeon/privacy.html | 무림전 |
+| https://wealthmassion.github.io/mulimjeon/support.html | 무림전 문의 (App Store) |
 | https://wealthmassion.github.io/guildtavern/privacy.html | 길드 식당 키우기 (com.euthydos.guildtavern) |
 | https://wealthmassion.github.io/lastbell/privacy.html | 헤드: 전국 크루 통일 / Last Bell (com.lastbell.idle) |
 | https://wealthmassion.github.io/lastbell/delete_account.html | 헤드: 전국 크루 통일 / Last Bell 계정 삭제 안내 |
